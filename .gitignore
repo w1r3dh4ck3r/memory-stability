@@ -1,0 +1,4 @@
+logs/*.txt
+logs/*.html
+logs/*.json
+!logs/.gitkeep
